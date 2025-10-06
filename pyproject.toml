@@ -1,0 +1,10 @@
+[project]
+name = "cluster-scoring"
+version = "0.1.0"
+description = "A comprehensive package for evaluating clustering results with various metrics including ARI, NMI, and Hungarian accuracy"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "numpy>=1.20.0",
+    "scipy>=1.7.0",
+]
